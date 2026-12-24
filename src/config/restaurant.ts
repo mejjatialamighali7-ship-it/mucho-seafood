@@ -92,7 +92,7 @@ export const restaurant = {
   /** Réseaux sociaux officiels — ceux-ci figurent sur la carte imprimée du restaurant. */
   social: {
     instagram: "https://www.instagram.com/muchoseafoodrestaurant/" as string | null,
-    facebook: "https://www.facebook.com/mucho" as string | null,
+    facebook: "https://www.facebook.com/share/1AGzrgMi3k/?mibextid=wwXIfr" as string | null,
     tiktok: null as string | null,
   },
 

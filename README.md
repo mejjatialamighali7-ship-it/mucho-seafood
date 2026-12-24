@@ -162,7 +162,7 @@ Après la mise en ligne : déclarez `https://votre-domaine/sitemap.xml` dans Goo
 
 **À confirmer**
 
-- Le compte Facebook est indiqué « /mucho » sur la carte : vérifier que facebook.com/mucho est bien la page du restaurant.
+- Facebook : lien de la page fourni par le patron le 24/12/2026 (src/config/restaurant.ts).
 - Identification des plats en photo : Friture Mucho, Linguine aux fruits de mer, Palourdes marinières.
 - Emplacement exact sur Google Maps : à remplacer par les coordonnées GPS dans `mapsQuery`.
 
